@@ -88,18 +88,16 @@ Tunnistetut asiakasprofiilit
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Aliisa Avanto, 87,
-  * Asiakas 2, Jamppa K.Ukka, 41,
-  * Asiakas 3, Jarno Purnu, 28, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, Kalervo Pulsu, 72, eläkeläinen, 
-  * Asiakas 5, Maija Laatikka, 34,
-  * Asiakas 6, Matias Moilanen, 
-  * Asiakas 7, Mauri "Sad Frog" L****n, 29
-  * Asiakas 8, Olga Tammimäki, 36
-  * Asiakas 9, Simo Selin, 55
+  * Asiakas 1, Aliisa Avanto, 85, mummo, rakastaa hoitaa eläimiä
+  * Asiakas 2, Jamppa K.Ukka, 41, kukkakauppias, vuodelevossa, (vain vasen käsi toimii)
+  * Asiakas 3, Jarno Purnu, 28, Muurame, myyjä, usein reissussa
+  * Asiakas 4, Kalervo Pulsu, 72, eläkeläinen, metsämies, (värisokea)
+  * Asiakas 5, Maija Laatikka, 34, Jyväskylä, tilapalveluasiantuntija, ulkoiluttaa koiria
+  * Asiakas 6, Matias Moilanen, töissä vuokrafirmalla, eksoottiset eläimet
+  * Asiakas 7, Mauri "Sad Frog" L****n, 29´, opiskelija/hakkeri
+  * Asiakas 8, Olga Tammimäki, 36, Petäjävesi, opiskelija
+  * Asiakas 9, Simo Selin, 55, töissä Valvirialla, aktiivinen eläinoikeusaktiivi
 
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Eliisa-Avanto)
   * [Linkki asiakasprofiiliin 2](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Jamppa-K.Ukka)
