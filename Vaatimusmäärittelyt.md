@@ -16,14 +16,16 @@ Salattu/Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko ja joku peliriippuvainen.
 
 
 
 ## Sisältö
 
-Sisällysluettelo ?
-
+Home
+Asiakaspersoonat
+Vaatimusmäärittely
+Scenaariot
 
 ## Johdatus
 
@@ -78,7 +80,7 @@ Sidosryhmät (esimerkkejä)
 * SuurAsiakasA, NordMan Oy, yritysasiakas
 * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
 * Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
+* 
 
 Tunnistetut asiakasprofiilit 
 
@@ -86,10 +88,16 @@ Tunnistetut asiakasprofiilit
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+  * Asiakas 1, Aliisa Avanto, 87,
+  * Asiakas 2, Jamppa K.Ukka, 41,
+  * Asiakas 3, Jarno Purnu, 28, suurmummo, Hankasalmi, (Sokea)
+  * Asiakas 4, Kalervo Pulsu, 72, eläkeläinen, 
+  * Asiakas 5, Maija Laatikka, 34,
+  * Asiakas 6, Matias Moilanen, 
+  * Asiakas 7, Mauri "Sad Frog" L****n, 29
+  * Asiakas 8, Olga Tammimäki, 36
+  * Asiakas 9, Simo Selin, 55
+
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
@@ -152,41 +160,33 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
+  * Web-kamera, Automaattiruokinta, videopuhelu
+  * yllä mainitut 
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Ominaisuus 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Web-kamera
+  * Vaatii käyttäjältä älypuhelimen/tietokoneen + softat
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 2
+### Automaattiruokinta
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * Tilauksesta ruokaa..
+  * Softa 
   * UI-Näkymä ?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 3
+### videopuhelu
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
+  * videopuhelu
+  * vaatii älypuhelimen tai tietokoneen kameralla sekä mikrofonilla. Vaatii myös sovelluksen.
   * UI-Näkymä ?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-## Käyttötapaukset
+
 
 ### Tärkeimmät käyttötapaukset kuvana
 
