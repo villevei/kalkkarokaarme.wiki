@@ -101,9 +101,16 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
-  * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
+  * [Linkki asiakasprofiiliin 1](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Eliisa-Avanto)
+  * [Linkki asiakasprofiiliin 2](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Jamppa-K.Ukka)
+  * [Linkki asiakasprofiiliin 3](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Jarno-Purnu)
+  * [Linkki asiakasprofiiliin 4](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Kalervo-Pulsu)
+  * [Linkki asiakasprofiiliin 5](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Maija-Laatikka)
+  * [Linkki asiakasprofiiliin 6](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Matias-Moilanen)
+  * [Linkki asiakasprofiiliin 7](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Mauri-%22Sad-Frog%22-L****n)
+  * [Linkki asiakasprofiiliin 8](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Olga-Tammim%C3%A4ki)
+  * [Linkki asiakasprofiiliin 9](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Simo-Selin)
+
 
 
 ## Sidosryhmäkartta (Stakeholder map)
