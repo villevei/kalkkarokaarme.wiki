@@ -1,31 +1,34 @@
-# Dokumentista
-
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
-
-
-
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+ Dokumentin versionumero X.Y
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+ Julkinen
 
 ### Oikeudet
 
-Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko ja joku peliriippuvainen.
-
+Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho .
 
 
 ## Sisältö
 
-Home
-Asiakaspersoonat
-Vaatimusmäärittely
-Scenaariot
+ Home
+ Asiakaspersoonat
+ Asiakasprofiili Eliisa Avanto
+ Asiakasprofiili Jamppa K.Ukka
+ Asiakasprofiili Jarno Purnu
+ Asiakasprofiili Kalervo Pulsu
+ Asiakasprofiili Maija Laatikka
+ Asiakasprofiili Matias Moilanen
+ Asiakasprofiili Mauri "Sad Frog" L****n
+ Asiakasprofiili Olga Tammimäki
+ Asiakasprofiili Simo Selin
+ Ominaisuudet
+ Scenet
+ Vaatimusmäärittelyt
+ Valikko
+
 
 ## Johdatus
 
@@ -41,8 +44,7 @@ Scenaariot
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+ Narsuman
 
 ### Toimittaja
 
