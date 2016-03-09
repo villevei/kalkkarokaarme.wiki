@@ -14,19 +14,33 @@ Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho .
 ## Sisältö
 
  Home
+
  Asiakaspersoonat
+
  Asiakasprofiili Eliisa Avanto
+
  Asiakasprofiili Jamppa K.Ukka
+
  Asiakasprofiili Jarno Purnu
+
  Asiakasprofiili Kalervo Pulsu
+
  Asiakasprofiili Maija Laatikka
+
  Asiakasprofiili Matias Moilanen
+
  Asiakasprofiili Mauri "Sad Frog" L****n
+
  Asiakasprofiili Olga Tammimäki
+
  Asiakasprofiili Simo Selin
+
  Ominaisuudet
+
  Scenet
+
  Vaatimusmäärittelyt
+
  Valikko
 
 
