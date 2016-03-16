@@ -18,8 +18,11 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Käyttäjänä haluan tietoa sovelluksen ominaisuuksista aloittaessani sovelluksen käytön
+* Käyttäjänä haluan yksinkertaisen tutorialin
+* Käyttäjänä haluan että voin valita mistä ominaisuuksista haluan tietää lisää
+* Ylläpitäjänä haluaisin että voin tehdä helposti muutoksia tutorialiin asiakaspalautteen myötä
+* Käyttäjänä haluan että mitään tutorial sivuja ei ole pakko katsoa vaan ne voisi skipata
 #3
 
 ### Käyttöliittymänäkymä/mock
