@@ -17,9 +17,9 @@ Sovelluksessa on QR-koodi lukija. QR-koodeja pystyisi jakamaan käyttäjien kesk
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjänä haluan että pystyn jakamaan eläimeni videokuvan toisille helposti
+* Käyttäjänä haluan että QR-koodin lukija olisi helppo käyttöinen
+* Käyttäjänä haluan että QR-koodin jakaminen olisi helppoa
 
 ### Käyttöliittymänäkymä/mock
 
