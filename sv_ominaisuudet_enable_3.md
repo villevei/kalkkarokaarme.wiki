@@ -17,9 +17,11 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjänä haluan helpon kirjautumis pohjan.
+* Käyttäjänä haluan että voin kirjautua sisään myös facebookilla
+* Käyttäjänä haluan yksinkertaisen käyttöliittymän
+* Käyttäjänä haluan että rekisteröityminen onnistuisi suomenkielellä
+* Käyttäjänä haluan että tietoni ovat turvassa
 
 ### Käyttöliittymänäkymä/mock
 
