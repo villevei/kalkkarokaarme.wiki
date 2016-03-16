@@ -85,7 +85,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* 
+* Käyttöliittymä pitää olla selkeä ja helppokäyttöinen
+* Tekstiruudut pitää olla tarpeeksi isot että tekstiä pystyy lukemaan
 * 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
