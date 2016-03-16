@@ -20,6 +20,7 @@ Sovelluksessa on QR-koodi lukija. QR-koodeja pystyisi jakamaan käyttäjien kesk
 * Käyttäjänä haluan että pystyn jakamaan eläimeni videokuvan toisille helposti
 * Käyttäjänä haluan että QR-koodin lukija olisi helppo käyttöinen
 * Käyttäjänä haluan että QR-koodin jakaminen olisi helppoa
+* Käyttäjänä haluan että QR-koodin lukeminen on nopeaa ja sovellus toimisi nopeasti
 
 ### Käyttöliittymänäkymä/mock
 
