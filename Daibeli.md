@@ -15,36 +15,38 @@ esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle 
 
 ## Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Testataan, että toimiiko videopuhelun laadun vaihtaminen videopuhelun aikaan.
 
 ## Linkit
 
-Vaatimus: REQID10202 Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia
-Käyttötapaus: UC12345
-Ominaisuus: XXXXX
-Alkutilanne (Pre-state):
+**Vaatimus**: Asiakkaan videopuhelun laadunvaihdon pitää suorittua, ilman että videopuhelu katkeaa/pysähtyy.
+
+**Käyttötapaus**: ebin xxxxxx
+
+**Ominaisuus**: Videopuhelu xxxLINKKIxxx
+
+**Alkutilanne (Pre-state)**:
 
 esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
 
 ## Testiaskeleet (Test Steps)
 
-esim Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+Toista seuraavat testiaskeleet 1MB, 10MB sekä 100MB nopeudella.
 
-Aseta palvelun kuormitus
-Mittaa kirjaantumiseen kuluva aika
-Kirjaudu ulos palvelusta
-Huomioitava testin aikana
+Aloita puhelu (aloittaa 360p laadulla)
+Vaihda 240p
+Vaihda 720p
 
-esim
+**Huomioitava testin aikana**
 
-Huomioi: esim. Kirjautumisen aikana näyttö ei välky
-Huomioi: esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
-Huomioi: esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
-Testin lopputilanne (End-State)
+Huomioi: Pysähtyykö/pikselöityykö kuva videon laadunvaihdon aikana.
+Huomioi: Pysähtyykö/muuttuuko ääni videon laadunvaihdon aikana.
+Huomioi: Vaihtuuko kuva välittömästä valinnan jälkeen.
 
-esim.
+**Testin lopputilanne (End-State):**
 
-Jokainen kirjaantuminen onnistui
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+Jokainen laadunvaihto onnistui.
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia FAIL Kirjaantumiseen kului aikaa > 3 sekuntia
+**Testin "tuomio"/tulos (Pass/Fail Criteria):**
+
+Vaihtaessa laatua 240p -> 720p aikaa kului liikaa
