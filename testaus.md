@@ -18,7 +18,7 @@ Saada selville toimiiko rekisteröitymis ominaisuus asiakkaita miellyttävällä
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [ominaisuus](https://github.com/villevei/kalkkarokaarme/wiki/sv_ominaisuudet_enable_3)
 
 ### Alkutilanne (Pre-state): 
 
