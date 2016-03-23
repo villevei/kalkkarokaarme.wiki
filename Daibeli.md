@@ -1,12 +1,14 @@
 **Testitapauksen suunnittelija**: villevei
+
 **Testitapauksen hyväksyjä**: _________
+
 **Luontipvm** : 23.03.2016
 
 ## Päivityshistoria
 
-versio 1.1 - **.03.2016 - villevei - ******...
-versio 1.0 - **.**.**** -
-versio 0.1 - **.**.**** - 
+versio 1.1 - xx.03.2016 - villevei - xxxxxx...
+versio 1.0 - xx.xx.xxxx -
+versio 0.1 - xx.xx.xxxx - 
 Testin kuvaus
 
 esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %
