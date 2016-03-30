@@ -14,6 +14,7 @@ Videopuhelu matkapuhelimen, tabletin tai tietokoneen kautta käytävää keskust
 * Web-kamera pet capsuleen
 * Mirofoni pet capsuleen
 * Näyttö petcapsuleen
+* Yhteystietojen lisääminen
 
 ## Ei toiminnalliset vaatimukset
 
