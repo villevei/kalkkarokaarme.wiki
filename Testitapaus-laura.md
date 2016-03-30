@@ -10,27 +10,26 @@
 
 ## Testin kuvaus
 
-    *  Saada selville toimiiko videopuhelyn yhteyden avaaminen
-    * Selvitetään antaako sovellus automaattisesti "redial" valinnan, jos yhteys kaatuu yllättäen
+    * Selvitetään tuleeko redial nappula viiveettä asiaalle, kun yhteys kaatuu.
 
 ## Testin tavoite
 
-Tarkistetaan, että videopuhelu yhteys toimii puolin ja toisin
-Linkit
+Luodaan tilanne, jossa yhteys kaatuu jolloinka tavoitteena on saada viiveettömästä redial nappula näytölle.
 
-    Vaatimus: REQID1234 Asiakaan videopuhelun yhdistäminen onnistuu mutkitta, ja mikäli yhteys kaatuu, on tultava automaattisesti redial nappi
+    Vaatimus: REQID1234 mikäli yhteys kaatuu, on tultava automaattisesti redial nappi
 
 ## Alkutilanne (Pre-state):
 
-* Palvelu saavutettavissa, asiakas voi yhdistää videopuhelun kohteeseen.
-* Testiaskeleet (Test Steps)
+* Palvelu saavutettavissa, asiakkaalle tulee redial näppäin yhteyden kaatuessa.
+## Testiaskeleet
 
-???
-## Huomioitavaa testin aikana
+* Otetaan videopuheluyhteys määränpäähän
+* Kesken videopuhelun, laitetaan wifi pois päältä, jolloinka nettiyhteys kaatuu mikä saa videopuheluyhteyden äkillisesti poikki
+* Testataan tuleeko asiakkaalle samantien redial nappula näytölle ja lähteekö videopuhelu yhdistämään nappia painamalla
 
-*     Painamalla nappia soita, videopuhelu yhdistyy
-*     Yhteyden kaatuessa, asiakas saa välittömästä redial napin näkyviin
+
+
 
 ## Testin lopputilanne
 
-    Jokainen soittokerta onnistuu
+    Joka kerta kun yhteys kaatuu, redial näppäin on käytettävissä ja toimii
