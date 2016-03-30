@@ -30,7 +30,7 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](http://i.imgur.com/GWCOXjE.png?1)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
