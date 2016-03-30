@@ -14,9 +14,9 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 * [Use Case 1](https://github.com/fnuzon/testing/wiki/usecase)
 * [Use Case 1](https://github.com/fnuzon/testing/wiki/usecase)
 
-###
+### Testitapaukset
 
-Testitapaukset
+* [Testitapaus](https://github.com/villevei/kalkkarokaarme/wiki/Testitapaus-Niko)
 
 
 
