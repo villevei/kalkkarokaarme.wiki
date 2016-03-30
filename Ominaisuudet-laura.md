@@ -3,7 +3,7 @@ Videopuhelu matkapuhelimen, tabletin tai tietokoneen kautta käytävää keskust
 
 # Use-case
 
-![Usecase1](http://imgur.com/zGNRFhW)
+![](http://i.imgur.com/zGNRFhW.png?1)
 
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
