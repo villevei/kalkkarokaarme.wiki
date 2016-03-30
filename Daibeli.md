@@ -12,19 +12,19 @@ versio 1.0 - xx.xx.xxxx -
 
 versio 0.1 - xx.xx.xxxx - 
 
-Testin kuvaus
+**Testin kuvaus**
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %
+Testataan vaihtaako ohjelma puhelun laadun jokaisella internetin nopeudella sulavasti, ilman että puhelu katkeaa tai ettei se puskuroi liian kauaa. 
 
 ## Testin tavoite
 
-Testataan, että toimiiko videopuhelun laadun vaihtaminen videopuhelun aikaan.
+Testataan, että vaihtaako sovellus videon laadun alle kolmessa sekunnissa jokaisella internetin nopeudella.
 
 ## Linkit
 
 **Vaatimus**: Asiakkaan videopuhelun laadunvaihdon pitää suorittua, ilman että videopuhelu katkeaa/pysähtyy.
 
-**Käyttötapaus**: ebin xxxxxx
+**Käyttötapaus**: Videopuhelu? xxx
 
 **Ominaisuus**: Videopuhelu xxxLINKKIxxx
 
