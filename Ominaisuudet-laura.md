@@ -3,7 +3,8 @@ Videopuhelu matkapuhelimen, tabletin tai tietokoneen kautta käytävää keskust
 
 # Use-case
 
-https://www.lucidchart.com/documents/edit/0a7e3dab-4ec5-4b1c-a184-255aebfc994d
+![Usecase1](http://imgur.com/zGNRFhW)
+
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
@@ -34,7 +35,7 @@ puhelun jälkeen puhelun voi lopettaa yhdellä näppäimellä
 Asiakas ottaa yhteyttä puhelimen sovelluksella petcapsuleen. Yhteys aktivoituu mutta kaatuu jostain syystä. 
 Asiakkaalle tulee puhelimeen näkymä, josta voi uudelleenyhdistää suoraan. Asiakas uudelleenyhdistää, jolloinka yhteys aktivoituu uudelleen. Yhteyden voi lopettaa painamalla yhtä näppäintä.
 
-### Käyttötarina nro 3
+
 
 
 
