@@ -6,7 +6,7 @@
 
 
 
-Testin kuvaus
+## Testin kuvaus
 
 esim 1: Testataan että käyttäjä voi luoda uuden yhteystiedon
 
@@ -19,13 +19,11 @@ esim 1: Tarkistetaan että luodessa uuden yhteystiedon, yhteystieto tallentuu ko
 *   Käyttötapaus: UC12345
 *   Ominaisuus: XXXXX
 
-Alkutilanne (Pre-state):
+## Alkutilanne (Pre-state):
 
 Asiakkaalla on kontaktilista johon voi luoda uuden yhteystiedon
 
 
-Testiaskel 	Odotettu tulos
-1. Aseta palvelun kuormitus 	
 
 Testiaskel 	Odotettu tulos
 1. Aseta kosteuden hälytysraja 50%:iin 	Hälytysraja muuttuu näytöllä
@@ -35,16 +33,17 @@ Testiaskel 	Odotettu tulos
 
 
 
-Testin lopputilanne (End-State)
+## Testin lopputilanne (End-State)
 
-esim 1:
-Jokainen yhteystiedon lisääminen onnistuu
+1.
 
-esim 2:
+    Jokainen yhteystiedon lisääminen onnistuu
+
+2.
 
     Yhteystiedot tallentuu kontaktilistaan
 
-Testin "tuomio"/tulos (Pass/Fail Criteria):
+## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 esim 1:
 
