@@ -10,8 +10,6 @@ Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivu
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
 
 
 
@@ -30,22 +28,25 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Käyttäjä pystyy aloittamaan ja keskeyttämään lähetyksen etänä
 * Lähetyksen laatua pystyy muutamaan
+* Lähetyksestä kerätään tietoja joita käyttäjä pystyy seuraamaan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Lähetykseen ei pääse ulkopuoliset
 * Lähetys pitää toimia myös hitaammalla yhteydellä
-* Lähetyksen pitää kestää useampaa käyttäjää yhtäaikaa
+* Lähetyksen pitää kestää yli 100 katsojaa yhtäaikaa
+* Lähetys palaa realiaikaan jos yhteys katkeaa
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Kuvan lähetyksessä käytetään tcp protokolaa
 
 
 ### Testauksessa huomioitavaa:
 
 * Huomioitava erillaisten yhteyksien ja laitteiden toimivuus
-* 
+
 
 
 ### Aikataulu/Roadmap
