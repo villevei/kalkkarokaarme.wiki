@@ -39,6 +39,3 @@ Asiakkaalle tulee puhelimeen näkymä, josta voi uudelleenyhdistää suoraan. As
 
 
 
-
-## JOTAIN2
-läcää
