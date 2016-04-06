@@ -37,14 +37,20 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 
 * Selkeät kentät mihin laittaa mitäkin tietoa
 * Jokaisen täytettävän kentän oikeaan yläkulmaan kysymysmerkki iconi josta tulee selitys mitä kyseiseen kenttään laitetaan
+* Salasana kysytään käyttäjältä kaksi kertaa rekisteröitymis vaiheessa
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* 
+* Tiedot täytyy tallentaa käyttäen TCP protokolla turvallisuuden parantamiseksi
+* Servereitten täytyy kestää n. 100 rekisteröitymistä samaan aikaan
+* Servereitten täytyy selvitä n. 10 000 käyttäjästä samanaikaisesti sovelluksessa
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tietojen täytyy tallentua tietokantaan
+* Jos salasana ei ole sama molemmissa salasana kentissä tulee siitä ilmoitus
+*
 
 
 ### Testauksessa huomioitavaa:
