@@ -30,15 +30,20 @@ Sovelluksessa on QR-koodi lukija. QR-koodeja pystyisi jakamaan käyttäjien kesk
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Valikkoon näkyville painike QR-koodin lukijaan
+*
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * QR-koodin lukemisen jälkeen tiedot ilmestyy sovellukseen automaattisesti
-* 
+* Tiedot täytyy olla välittää TCP protokollalla turvallisuuden vuoksi
+* QR-koodin lukijan täytyy avautua sovelluksesta n. 2 sekunnissa
+* Toiminnon täytyy toimia kunnolla vaikka n. 1000 käyttäjää käyttäisi samanaikaisesti toimintoa
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * QR-koodin lukijan täytyy hyvin helppo käyttöinen
+
+
 
 
 ### Testauksessa huomioitavaa:
