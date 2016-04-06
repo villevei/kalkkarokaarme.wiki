@@ -4,9 +4,7 @@ Yleiskuvaus	Tutorialin tarkoituksena on perehdyttää käyttäjiä sovelluksessa
 
 ## Kuva
 
-
-
-
+[Usecase](https://www.lucidchart.com/invitations/accept/208e7182-051d-4f03-ba3c-b7a2a750949d)
 
 ###Laatija	Niko Tamminen
 
