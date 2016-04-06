@@ -10,11 +10,6 @@ Ongelma tilanteessa käyttäjä voi soittaa tai avata pet capsule ohjelmasta hel
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -25,7 +20,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-
+![](http://i.imgur.com/W1nKDKQ.jpg)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
