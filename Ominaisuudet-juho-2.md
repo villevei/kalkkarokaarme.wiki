@@ -10,7 +10,7 @@ Ongelma tilanteessa käyttäjä voi soittaa tai avata pet capsule ohjelmasta hel
 
 ### Käyttötapaukset (Use Cases)
 
-[Video puhelu use case](https://github.com/villevei/kalkkarokaarme/wiki/Use-case-Juho)
+[Help Desk use case](https://github.com/villevei/kalkkarokaarme/wiki/Use-case-juho-2)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
