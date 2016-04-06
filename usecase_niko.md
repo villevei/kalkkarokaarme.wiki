@@ -20,6 +20,8 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 [Linkki blueprinttiin](https://www.lucidchart.com/invitations/accept/2b5e0486-06e9-4c38-95e4-8d18a161d69a)
 
+[Usecase](https://www.lucidchart.com/invitations/accept/5e3e5bff-37c2-40b0-8d17-29507fb8dd51)
+
 
 ###Laatija	Niko Tamminen
 
