@@ -18,6 +18,8 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](http://i.imgur.com/jpgPQ8f.png)
 
+[Linkki blueprinttiin](https://www.lucidchart.com/invitations/accept/2b5e0486-06e9-4c38-95e4-8d18a161d69a)
+
 
 ###Laatija	Niko Tamminen
 
