@@ -33,21 +33,24 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Asiakas saa itse valita mistä ominaisuuksista haluaa lisätietoa
+* Jokaisella tutorialin välilehdellä oltava exit painike, josta pääsee pois tutoriaalista
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Tutorial ikkuna tulee kaikille näkyviin selvästi
-* 
+* Tutoriaalin täytyy toimia n. 1000 samanaikaisella käyttäjällä
+* Tutorial ikkunoitten täytyy vaihtua 0.5s painalluksesta
+* Tutorial ikkunan täytyy skaalautua älypuhelimesta -> tablettiin asti
 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Tutorial ikkunan on tultava näkyviin kaikille!
+* Tutorial on suomeksi ja englanniksi
 
 
 ### Testauksessa huomioitavaa:
 
 * Asiakkaiden palaute
-* 
+* Tarviiko tutoriaalin muille kielille
 
 
 ### Aikataulu/Roadmap
