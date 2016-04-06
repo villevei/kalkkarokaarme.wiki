@@ -16,7 +16,7 @@ Ongelma tilanteessa käyttäjä voi soittaa tai avata pet capsule ohjelmasta hel
 * Käyttäjä haluaa että keskustelut pysyvät yksityisinä.
 * Käyttäjä ei halua vahigossa yhdistää esim. johnkin 3. osapuolen huijauspalveluun.
 * Käyttäjä haluaa palvelun olevan helppokäyttöinen ettei avunpyyntö ole hankalaa. 
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -27,22 +27,23 @@ Ongelma tilanteessa käyttäjä voi soittaa tai avata pet capsule ohjelmasta hel
 
 * Käyttöliittymä pitää olla selkeä ja helppokäyttöinen
 * Tekstiruudut pitää olla tarpeeksi isot että tekstiä pystyy lukemaan
-* 
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
 * Käyttäjä pystyy ottamaan yhteyden vaikka pet capsule ei toimisi
-* 
+* Chat pitää latautua nopeasti ja selkeästi
+* Viestit pitää salata
+* Viestit pitää tallentua että käyttäjä voi lukea ohjeet myös myöhemmin
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
 ### Testauksessa huomioitavaa:
 
 * Huomioitava erillaisten yhteyksien ja laitteiden toimivuus
-* 
+
 
 
 ### Aikataulu/Roadmap
