@@ -8,7 +8,7 @@
 
 ### Oikeudet
 
-Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho .
+Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho Askola .
 
 
 ## Sisältö
