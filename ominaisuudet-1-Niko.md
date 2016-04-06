@@ -12,8 +12,8 @@ Asiakas luo tunnukset sovellukseen, jonka jälkeen näytölle tulee ehdotus tuto
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](https://github.com/fnuzon/testing/wiki/usecase)
-* [Use Case 1](https://github.com/fnuzon/testing/wiki/usecase)
+* [Use Case 1](https://www.lucidchart.com/invitations/accept/208e7182-051d-4f03-ba3c-b7a2a750949d)
+* [Use Case 1](https://www.lucidchart.com/invitations/accept/208e7182-051d-4f03-ba3c-b7a2a750949d)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
