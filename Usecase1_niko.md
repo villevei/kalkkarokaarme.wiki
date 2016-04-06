@@ -6,7 +6,7 @@ Käyttäjän rekisteröityminen sovellukseen
 
 ## Kuva
 
-
+[usecase](https://www.lucidchart.com/invitations/accept/a22750ba-034d-48b8-938c-794153c3da57)
 
 ###Laatija	Niko Tamminen
 
