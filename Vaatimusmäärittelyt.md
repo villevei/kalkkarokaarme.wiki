@@ -1,6 +1,8 @@
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Dokumentin sisältö
 
- Dokumentin versionumero X.Y
+Tässä dokumentissa kuvaillaan palvelumuotoilua ja ohjelmistosuunnittelua kuviteellisen tuotteen parissa.
+
+
 
 ### Materiaalin luokittelu
 
@@ -13,48 +15,26 @@ Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho Askola
 
 ## Sisältö
 
- Home
 
- Asiakaspersoonat
-
- Asiakasprofiili Eliisa Avanto
-
- Asiakasprofiili Jamppa K.Ukka
-
- Asiakasprofiili Jarno Purnu
-
- Asiakasprofiili Kalervo Pulsu
-
- Asiakasprofiili Maija Laatikka
-
- Asiakasprofiili Matias Moilanen
-
- Asiakasprofiili Mauri "Sad Frog" L****n
-
- Asiakasprofiili Olga Tammimäki
-
- Asiakasprofiili Simo Selin
-
- Ominaisuudet
-
- Scenet
-
- Vaatimusmäärittelyt
-
- Valikko
+Tässä vaatimusmäärittelyssä käydään läpi tuotetta nimeltä PetCapsule, dokumentissa kuvaillaan kyseisen tuotteen suunnittelue sekä toimintaan liittyviä ominaisuuksia. Lisänä vaatimusmäärittely sisältää erilaisia käyttötapauksia erilaisilta asiakasehdokkailta.
 
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+Vaatimusmäärittelyn tehtävänä on käydä vaihe vaiheelta läpi tuotteen testausta sekä suunnittelua. Vaatimusmäärittelyssä tämä tuote on vielä suunnitteluvaiheessa.
+
+Dokumentti on luotu Ohjelmistosuunnittelu ja testaus kurssin ryhmätyöprojektina. Kurssin tavoitteena on luoda vaatimusmäärittely tuotteesta ja sen ominaisuuksista käyttäen GitHub palvelua. 
+
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+
+Mitä määritetyltä palvelulta odotetaan?:
+
+Tavoitteena on että tuotteella ja sen tarjoamilla palveluilla pystytään pitämään yhteyttä lemmikkiin, kun käyttäjä ei ole sen luona. Tuotteeseen kehitetään ominausuuksia, jotka luovat erilaisia yhteydenpito mahdollisuuksia lemmikin ja omistajan välille.
+
+Asiakastarina (esimerkki):
+Allu Asiakas on 30 vuotias työssä käyvä naishenkilö, joka omistaa koiran. Koira joutuu joskus olemaan kotona päiviä yksin, kun Allu on työmatkoilla. PetCapsule tuo Allu Asiakkaalle mahdollisuuden pitää yhteyttä lemmikkiinsä ja etäruokkia sitä ollessaan itse työmatkalla.  
 
 ### Tilaaja
 
@@ -62,13 +42,11 @@ Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho Askola
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+Laura Kesäniemi, Niko Tamminen, Ville Veijanen ja Juho Askola
 
 ### Aikataulu
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -79,41 +57,24 @@ Dokumentin omistaa Laura Kesänmiemi, Ville Veijanen, Niko Tamminen, Juho Askola
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
+Esimerkkejä PetCapsule Oy sidosryhmän jäsenistä.
 
-### Sidosryhmät (Stakeholders)
+PetCapsule Oy, Palvelun tarjoaja
+Maija Makkonen, yrityksen osakas, osakkeen omistaja 20%
+Anna Mikkola, yrityksen osakas, omistaa 5 %
+Tuotantotiimi, yrityksen työntekijät, Maisa, Tuomo, Tommi ja Venla
+SuurAsiakas A, Musti ja Mirri Oy, yritysasiakas
+SuurAsiakas B, Lemmikkikauppa Oy, yritysasiakas
+PetPhone Oy, kilpailija
+Allu Asiakas, asiakas
 
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
-Sidosryhmät (esimerkkejä)
+### Sidosryhmä kartta 
 
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* 
+![](http://uppaa.fi/image/gKx)
 
-Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
-
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Aliisa Avanto, 85, mummo, rakastaa hoitaa eläimiä
-  * Asiakas 2, Jamppa K.Ukka, 41, kukkakauppias, vuodelevossa, (vain vasen käsi toimii)
-  * Asiakas 3, Jarno Purnu, 28, Muurame, myyjä, usein reissussa
-  * Asiakas 4, Kalervo Pulsu, 72, eläkeläinen, metsämies, (värisokea)
-  * Asiakas 5, Maija Laatikka, 34, Jyväskylä, tilapalveluasiantuntija, ulkoiluttaa koiria
-  * Asiakas 6, Matias Moilanen, töissä vuokrafirmalla, eksoottiset eläimet
-  * Asiakas 7, Mauri "Sad Frog" L****n, 29´, opiskelija/hakkeri
-  * Asiakas 8, Olga Tammimäki, 36, Petäjävesi, opiskelija
-  * Asiakas 9, Simo Selin, 55, töissä Valvirialla, aktiivinen eläinoikeusaktiivi
-
 
   * [Linkki asiakasprofiiliin 1](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Eliisa-Avanto)
   * [Linkki asiakasprofiiliin 2](https://github.com/villevei/kalkkarokaarme/wiki/Asiakasprofiili-Jamppa-K.Ukka)
@@ -127,9 +88,7 @@ Esimerkkejä! korvatkaa
 
 
 
-## Sidosryhmäkartta (Stakeholder map)
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
@@ -143,72 +102,34 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmisosta tulee olemaan
 
-ohjelmiston osa-alueita/lohkoja?
+* Työpöytäversio
+* Mobiiliversio
+* Käyttöliittymät
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
 
 ## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
+[Tutorial toiminto ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-1-Niko)
+[QR koodi lukija ominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-2-Niko)
+[rekisteröitymisominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-3-Niko)
+[Videopuhelu ominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/Ominaisuudet-laura)
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Videopuhelu
 
-* lorem ipsum
-* Blue Print-kuva ?
+[videopuhelu](https://github.com/villevei/kalkkarokaarme/wiki/Ominaisuudet-laura)
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Tutorial
 
-* lorem ipsum
-* Blue Print-kuva ?
+[Tutorial](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-1-Niko)
 
+### QR koodi lukija
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
-
-  * Web-kamera, Automaattiruokinta, videopuhelu
-  * yllä mainitut 
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
-### Ominaisuus 1
-
-  * Web-kamera
-  * Vaatii käyttäjältä älypuhelimen/tietokoneen + softat
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Automaattiruokinta
-
-  * Tilauksesta ruokaa..
-  * Softa 
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### videopuhelu
-
-  * videopuhelu
-  * vaatii älypuhelimen tai tietokoneen kameralla sekä mikrofonilla. Vaatii myös sovelluksen.
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+[QR koodi lukija](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-2-Niko)
 
 
-
-### Tärkeimmät käyttötapaukset kuvana
-
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
 
@@ -239,52 +160,15 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-## Yleiset vaatimukset (Functional Requirements)
-
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
-
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
-
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-### Käytettävyys
-
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
-
-# Käyttöliittymä prototyyppi
 
 
-### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+
+
+
+
 
 
 ## Palvelun/ohjelmiston arkkitehtuuri
