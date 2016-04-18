@@ -16,8 +16,10 @@ Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivu
 ### Alustavat käyttäjätarinat (User Storys)
 
 * Katsojat haluavat kommentoida lähetystä
-* Käyttäjä haluaa 
-#3
+* Käyttäjä haluaa selkää kuvaa
+* Käyttäjä haluaa säätää ääntä
+* Käyttäjä haluaa että kuva ei pätki
+
 
 ### Käyttöliittymänäkymä/mock
 
