@@ -1,11 +1,11 @@
-# Ominaisuus Livekuva
+# Ominaisuus Videopuhelu
 
 * Ominaisuuden vastuuhenkilö: Juho Askola
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivuille tai mobiiliohjelmaan. Livekuvaa pystyy jakamaan muiden pet capsule käyttäjien kanssa. Käyttäjä voi myös itse käyttää livekuvaa matkalla ilman erillistä puhelua.
+Käyttäjä lähettää pet capsule laitteestaan Videopuhelun. Videopuheluun voi liittyä useampi henkilö.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -15,7 +15,6 @@ Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivu
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* Katsojat haluavat kommentoida lähetystä
 * Käyttäjä haluaa selkää kuvaa
 * Käyttäjä haluaa säätää ääntä
 * Käyttäjä haluaa että kuva ei pätki
@@ -28,16 +27,15 @@ Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivu
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä pystyy aloittamaan ja keskeyttämään lähetyksen etänä
-* Lähetyksen laatua pystyy muutamaan
-* Lähetyksestä kerätään tietoja joita käyttäjä pystyy seuraamaan
+* Käyttäjä pystyy aloittamaan ja keskeyttämään puhelun etänä
+* puhelun laatua pystyy muutamaan
+* puhelusta kerätään tietoja joita käyttäjä pystyy seuraamaan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Lähetykseen ei pääse ulkopuoliset
-* Lähetys pitää toimia myös hitaammalla yhteydellä
-* Lähetyksen pitää kestää yli 100 katsojaa yhtäaikaa
-* Lähetys palaa realiaikaan jos yhteys katkeaa
+* Puheluun ei pääse ulkopuoliset
+* Puhelu pitää toimia myös hitaammalla yhteydellä
+* Puhelu palaa takaisin jos yhteys katkeaa välittömästi
 
 
 ### Ominaisuuteen liittyvät rajaukset
