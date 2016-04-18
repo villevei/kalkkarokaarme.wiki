@@ -111,10 +111,7 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-[Tutorial toiminto ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-1-Niko)
-[QR koodi lukija ominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-2-Niko)
-[rekisteröitymisominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-3-Niko)
-[Videopuhelu ominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/Ominaisuudet-laura)
+
 
 
 ### Livekuva
