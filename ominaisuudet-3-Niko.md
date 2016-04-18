@@ -11,7 +11,7 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 ### Käyttötapaukset (Use Cases)
 
 
-[https://github.com/villevei/kalkkarokaarme/wiki/Usecase1_niko](Use Case)
+[Use case](https://github.com/villevei/kalkkarokaarme/wiki/Usecase1_niko)
 
 ### Testitapaukset
 
