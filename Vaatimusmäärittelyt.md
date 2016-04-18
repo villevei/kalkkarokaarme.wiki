@@ -71,7 +71,7 @@ Allu Asiakas, asiakas
 
 ### Sidosryhmä kartta 
 
-![](http://imgur.com/qKwMNki)
+![Stakeholder](http://imgur.com/qKwMNki)
 
 
 ## Asiakasprofiilit (Customer Profiles)
