@@ -9,7 +9,7 @@ Käyttäjä soittaa petcapsule appillä puhelun kotiinsa petcapsule laitteeseen
 
 ## Kuva
 
-![](https://camo.githubusercontent.com/e79269a4fef5df38d1195e8361d51735faaf980e/687474703a2f2f692e696d6775722e636f6d2f37484a666d4f482e6a7067)
+![](https://i.imgur.com/IAkvILV.png)
 
 ###Laatija	Juho "Lajuri" Askola
 
