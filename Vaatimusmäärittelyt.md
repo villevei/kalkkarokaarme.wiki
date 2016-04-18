@@ -94,7 +94,7 @@ Allu Asiakas, asiakas
 
 
 
-  * ![Asiakaspolku](hhttp://i.imgur.com/nSQ2DJF.png)
+  * ![Asiakaspolku](http://i.imgur.com/nSQ2DJF.png)
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
