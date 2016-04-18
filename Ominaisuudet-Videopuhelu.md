@@ -11,6 +11,8 @@ Käyttäjä lähettää pet capsule laitteestaan Videopuhelun. Videopuheluun voi
 ### Käyttötapaukset (Use Cases)
 [Use Case](https://github.com/villevei/kalkkarokaarme/wiki/Use-case-Juho)
 
+### Testitapaukset
+
 
 
 ### Alustavat käyttäjätarinat (User Storys)
