@@ -11,8 +11,7 @@ Sovellukseen rekisteröityminen. Jossa kysytään etu- ja sukunimi, sähköposti
 ### Käyttötapaukset (Use Cases)
 
 
-* [Use Case 1](https://www.lucidchart.com/invitations/accept/a22750ba-034d-48b8-938c-794153c3da57)
-* [Use Case 1](https://www.lucidchart.com/invitations/accept/a22750ba-034d-48b8-938c-794153c3da57)
+[https://github.com/villevei/kalkkarokaarme/wiki/Usecase1_niko](Use Case)
 
 ### Testitapaukset
 
