@@ -123,29 +123,17 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 
 ### Tutorial
 
-[Tutorial](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-1-Niko)
+[Tutorial](https://github.com/villevei/kalkkarokaarme/wiki/Tutorial-Niko)
 
 ### QR koodi lukija
 
-[QR koodi lukija](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-2-Niko)
+[QR koodi lukija](https://github.com/villevei/kalkkarokaarme/wiki/QR-koodi-Niko)
+
+### Rekisteröityminen
+
+[Rekisteröityminen](https://github.com/villevei/kalkkarokaarme/wiki/Rekister%C3%B6ityminen-Niko)
 
 
-
-### Käyttötapaus 1
-
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 2
-
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 3
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
 
