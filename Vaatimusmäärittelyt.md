@@ -112,7 +112,9 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
 
+### Rekisteröityminen
 
+[Rekisteröityminen](https://github.com/villevei/kalkkarokaarme/wiki/Rekister%C3%B6ityminen-Niko)
 
 ### Videopuhelu
 
@@ -126,9 +128,7 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 
 [QR koodi lukija](https://github.com/villevei/kalkkarokaarme/wiki/QR-koodi-Niko)
 
-### Rekisteröityminen
 
-[Rekisteröityminen](https://github.com/villevei/kalkkarokaarme/wiki/Rekister%C3%B6ityminen-Niko)
 
 
 
