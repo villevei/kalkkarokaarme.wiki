@@ -116,7 +116,7 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 
 ### Videopuhelu
 
-[Videopuhelu](https://github.com/villevei/kalkkarokaarme/wiki/Ominaisuudet-Livekuva)
+[Videopuhelu](https://github.com/villevei/kalkkarokaarme/wiki/Ominaisuudet-Videopuhelu)
 
 ### Tutorial
 
