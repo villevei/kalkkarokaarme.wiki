@@ -109,7 +109,7 @@ PetCapsule ohjelmisto käytetään pääasiallisesti mobiililaitteella. Ohjelmis
 * Käyttöliittymät
 
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+## Tärkeimmät piirteet/ominaisuudet (Features)
 
 [Tutorial toiminto ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-1-Niko)
 [QR koodi lukija ominaisuus ja käyttäjäpolku](https://github.com/villevei/kalkkarokaarme/wiki/ominaisuudet-2-Niko)
